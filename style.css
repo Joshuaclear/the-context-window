@@ -79,3 +79,14 @@ footer.disclosure { max-width: 1060px; margin: 0 auto; padding: 1rem 1rem 2rem; 
 .hero-panel .panel{background:#101826;color:#eef3ff;padding:2.2rem 1.5rem;text-align:center;border-top:6px solid #3fa7ff}
 .hero-panel .tokens{font-family:ui-monospace,Menlo,monospace;letter-spacing:.18em;color:#8fc9ff;font-size:.8rem}
 .hero-panel h2{border:0;color:white;font-size:1.8rem;margin:.6rem 0}
+
+/* --- Banner & imagery (standing rule: never text-only) --- */
+figure.banner{max-width:1060px;margin:.8rem auto 0;padding:0 1rem}
+figure.banner img{width:100%;height:auto;border-top:3px solid #1a1a1a;border-bottom:1px solid #1a1a1a}
+.lead figure{margin:.6rem 0 1rem}
+figure.diagram img{object-fit:contain;background:#f2f5fa;border:1px solid #dbe2ec}
+figcaption .credit{color:#8a94a3;font-size:.92em}
+.front-art{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin:1.4rem 0}
+.front-art figure{margin:0}.front-art figure img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.front-art figure.diagram img{object-fit:contain}
+@media(max-width:700px){.front-art{grid-template-columns:1fr}}
