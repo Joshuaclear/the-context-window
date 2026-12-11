@@ -5,70 +5,87 @@
 <meta property="og:title" content="The Context Window — Friday, December 11, 2026">
 <meta property="og:description" content="A short, sourced tech and AI brief, Tuesdays and Fridays.">
 <meta property="og:type" content="article"><meta property="og:url" content="https://Joshuaclear.github.io/the-context-window/editions/2026-12-11.html">
+<meta property="og:image" content="https://Joshuaclear.github.io/the-context-window/images/banner.jpg">
+<meta property="og:image:alt" content="A dark arched room with a glowing four-pane window looking onto a digital city and network globe">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="../style.css"></head>
 <body id="top">
 <header class="masthead"><p class="kicker">Tech &amp; Artificial Intelligence</p><h1>The Context Window</h1>
 <p class="tagline">A free brief on models, research, products and policy — and what it means in plain language.</p></header>
+<figure class="banner"><img src="../images/banner.jpg" width="1488" height="573" alt="A dark arched room with a glowing four-pane window looking onto a digital city and network globe"></figure>
 <div class="dateline"><span><strong>Friday, December 11, 2026</strong></span><span>First edition &middot; Tuesdays and Fridays &middot; Free</span></div>
 <nav class="sections" aria-label="Sections"><a href="#lead">Lead</a><a href="#models">Models</a><a href="#research">Research</a><a href="#products">Products</a><a href="#policy">Policy</a><a href="../index.html#archive">Archive</a></nav>
 <main>
 <section class="lead" id="lead"><h2>Anthropic says the risk from AI helping build its successors is now “uncertain”</h2>
 <p class="dek">The company raised one of its own catastrophic-risk ratings, kept another at “low,” and said it is slowing its next big training run.</p>
+<figure class="lead-image"><img src="../images/2026-12-11/lead-research-loop.jpg" alt="Illustration of a research laboratory at night, a loop of light linking servers and a whiteboard around a glowing question mark" loading="lazy"><figcaption>When the tools start doing the research, how sure can anyone be about the risk? <span class="credit">Illustration</span></figcaption></figure>
 <p class="body">In updates published December 10 to its August Risk Report, Anthropic moved the catastrophic risk from automating AI research and development — using models to help train their successors — from “low” to “uncertain.” That word has a narrow meaning here: Anthropic says it can no longer confidently call the risk low, while “medium” or “high” would overstate it. It also says models have begun completing some research improvements on their own, start to finish, well enough for production use, though AI research is not fully automated. Anthropic says it has delayed pretraining its next frontier model until January while it works on model-weight security and alignment, and may delay further.</p>
 <p class="source">Source: <a href="https://www.anthropic.com/news/risk-report-updates">Anthropic</a></p></section>
 
 <h2 id="models">Models</h2><div class="stories">
 <article class="story"><p class="section-label">Models</p><h3>Google’s Nano Banana 3 edits one object at a time</h3>
+<figure class=""><img src="../images/2026-12-11/image-layers.jpg" alt="Illustration of a still-life image separating into floating transparent layers" loading="lazy"><figcaption>One object at a time: background, object and text as separate layers. <span class="credit">Illustration</span></figcaption></figure>
 <p>Google introduced Nano Banana 3 on December 8, an image model built for step-by-step editing rather than starting over. It can isolate a single object, split a flat image into background, object and text layers, make backgrounds transparent, and recolor with an exact hex code. Google says it is rolling out in the Gemini app, Google Search and Gemini Notebook, with other features varying by product; every image carries its SynthID watermark and C2PA Content Credentials.</p>
 <p class="source">Source: <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/">Google</a></p></article>
 
 <article class="story"><p class="section-label">Models</p><h3>Meta’s small Muse Ember 1.1 gets cheaper</h3>
+<figure class="diagram"><img src="../images/2026-12-11/ember-prices.svg" alt="Diagram of Muse Ember 1.1 price changes: tokens down 30 percent, cached reads down 50 percent, long-context premium removed" loading="lazy"><figcaption>The price cuts at a glance. <span class="credit">Diagram: The Context Window, from Meta's published figures</span></figcaption></figure>
 <p>Meta introduced Muse Ember 1.1 on December 8, the small model meant for high-volume agent work such as coding subtasks, long documents and extraction. Meta says it works at about half the cost per task of its predecessor — that is the company’s own claim — and that it cut new input and output token prices by 30%, cached-input reads by 50%, and removed the long-context premium.</p>
 <p class="source">Source: <a href="https://www.pymnts.com/news/artificial-intelligence/2026/meta-targets-business-workflows-with-efficiency-focused-muse-ember-1-1-model/">PYMNTS, reporting Meta’s post</a></p></article>
 
 <article class="story"><p class="section-label">Models</p><h3>Google ships two new transcription models</h3>
+<figure class="diagram"><img src="../images/2026-12-11/transcription-errors.svg" alt="Chart showing word error rates of 2.18 percent for recorded audio and 2.58 percent for live speech" loading="lazy"><figcaption>Fewer wrong words, recorded and live. <span class="credit">Diagram: The Context Window</span></figcaption></figure>
 <p>Google released Gemini Transcribe 1 for recorded audio and Gemini Transcribe Live 1 for live speech on December 10. The Decoder, citing Artificial Analysis figures, reports the live model’s final-transcript word error rate falling to 2.58% and the recorded-audio model reaching 2.18%, with both cheaper than their predecessors. Both are in the Gemini app and behind YouTube automatic captions, including Shorts, and are available to developers through the Gemini API and Google AI Studio.</p>
 <p class="source">Source: <a href="https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/">The Decoder</a></p></article>
 
 <article class="story"><p class="section-label">Models</p><h3>Cohere releases open-weight speech models</h3>
+<figure class="diagram"><img src="../images/2026-12-11/cohere-models.svg" alt="Diagram comparing the 2 billion and 450 million parameter Cohere speech models, 14 languages" loading="lazy"><figcaption>Two sizes, both downloadable. <span class="credit">Diagram: The Context Window, from Cohere's figures</span></figcaption></figure>
 <p>Cohere released Transcribe 2 and the smaller Transcribe 2 Nano as open-weight speech-recognition models under the Apache 2.0 license, so they can be downloaded and run on your own hardware. The full model has 2 billion parameters and Nano 450 million; both cover 14 languages, detect the spoken language, and return word-level timestamps. Cohere reports a 4.39% English word error rate for Transcribe 2 on the Hugging Face Open ASR Leaderboard — its own published figure.</p>
 <p class="source">Source: <a href="https://cohere.com/blog/transcribe-2">Cohere</a></p></article>
 </div>
 
 <h2 id="research">Research</h2><div class="stories">
 <article class="story"><p class="section-label">Research</p><h3>AlphaFold Kinome maps which enzymes flip protein switches</h3>
+<figure class=""><img src="../images/2026-12-11/protein-switches.jpg" alt="Illustration of a glowing protein structure with amber phosphate spheres being attached by an enzyme" loading="lazy"><figcaption>Kinases flip proteins on and off; for 95% of known sites, which kinase does it is unknown. <span class="credit">Illustration</span></figcaption></figure>
 <p>Google DeepMind unveiled AlphaFold Kinome on December 10, a model that predicts which kinase enzymes switch other proteins on and off by attaching phosphate groups. Nature reports that for 95% of known phosphorylation sites, the responsible kinase is not known, which is the gap the model aims at. The work is described in a preprint and has not been peer reviewed, so its predictions should be read as research leads, not settled findings.</p>
 <p class="source">Source: <a href="https://www.nature.com/articles/d41586-026-04042-7">Nature</a></p></article>
 
 <article class="story"><p class="section-label">Research</p><h3>A dwarf planet candidate turns up in old telescope data</h3>
+<figure class=""><img src="../images/2026-12-11/dwarf-planet-archive.jpg" alt="Illustration of a small icy world rising from old star charts into a dark sky" loading="lazy"><figcaption>Hidden in public telescope archives, found in under five hours of searching. <span class="credit">Illustration</span></figcaption></figure>
 <p>University of Toronto PhD student Nolan Koblischke asked Claude to search public telescope archives for Planet 9; in just under five hours, Anthropic reports, it found a bright dwarf planet candidate instead, estimated at 700–900 kilometers across, about a third of Pluto’s diameter. An MIT team found the same object independently in the same public data, and measurements have been submitted to the Minor Planet Center. It is a candidate, not a confirmed or officially recognized dwarf planet.</p>
 <p class="source">Source: <a href="https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data">Anthropic</a></p></article>
 </div>
 
 <h2 id="products">Products &amp; Tools</h2><div class="stories">
 <article class="story"><p class="section-label">Products</p><h3>Google’s Gemini agent goes global — and can run Claude</h3>
+<figure class="diagram"><img src="../images/2026-12-11/gemini-agent.svg" alt="Diagram showing Workspace feeding the Gemini agent, with a choice of Gemini, Claude and forthcoming OpenAI models" loading="lazy"><figcaption>One agent, a choice of brains. <span class="credit">Diagram: The Context Window</span></figcaption></figure>
 <p>Google expanded its Gemini agent for business globally on December 9, bringing it into Google Workspace, including Gmail’s AI Inbox, where one click can start multi-step work such as drafting replies or pulling data into Sheets. New “minis” — specialized coworker agents for repeatable tasks like onboarding or weekly reports — are in preview. Administrators can also opt in to Anthropic’s Claude Opus 5.5 and Sonnet 5.5 inside the agent today; Google says OpenAI models roll out in preview next week, so those are announced, not live yet.</p>
 <p class="source">Source: <a href="https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/">Google</a></p></article>
 
 <article class="story"><p class="section-label">Products</p><h3>Claude Duet drops its waitlist</h3>
+<figure class="diagram"><img src="../images/2026-12-11/duet-loop.svg" alt="Diagram of Duet checking email and calendar, picking up tasks, and asking before payments or deletions" loading="lazy"><figcaption>Proactive, with a hand on the brake. <span class="credit">Diagram: The Context Window</span></figcaption></figure>
 <p>Anthropic took Claude Duet, its proactive work agent, out of research preview on December 10, opening it to Pro, Max, Ultra and Team subscribers in more than 150 countries with no waitlist. Duet checks connected tools such as email and calendar and picks up tasks without waiting to be asked, running on its own cloud computer. It still asks before higher-risk actions such as payments and deletions, and it is not yet available in the EEA, UK or Switzerland.</p>
 <p class="source">Source: <a href="https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries/">9to5Mac</a></p></article>
 
 <article class="story"><p class="section-label">Products</p><h3>Google’s Gemini glasses go on sale from $395</h3>
+<figure class="diagram"><img src="../images/2026-12-11/glasses-specs.svg" alt="Diagram of smart glasses with published basics: from 395 dollars, 12 megapixel camera, about nine hours per charge, recording light" loading="lazy"><figcaption>The published basics. <span class="credit">Diagram: The Context Window</span></figcaption></figure>
 <p>Google and Samsung’s Intelligent Eyewear went on sale December 10 through Warby Parker, starting at $395, and Gentle Monster. The glasses carry a 12-megapixel camera, open-ear speakers and Gemini, with an indicator light when recording and options to turn the camera, microphone and Gemini off. Neowin reports up to nine hours on a full charge, and that the glasses need a paired phone within Bluetooth range for full features.</p>
 <p class="source">Source: <a href="https://www.neowin.net/news/googles-intelligent-eyewear-is-now-available-for-sale-starting-at-395/">Neowin</a></p></article>
 
 <article class="story"><p class="section-label">Products</p><h3>Claude no longer has to wait on slow tools</h3>
+<figure class="diagram"><img src="../images/2026-12-11/async-tools.svg" alt="Timeline diagram: before, a slow tool paused the whole chat; now Claude keeps working while the tool runs" loading="lazy"><figcaption>Before and after async tools. <span class="credit">Diagram: The Context Window</span></figcaption></figure>
 <p>Anthropic launched async tools on its Messages API on December 9, so an application can mark a slow tool call as “running” and Claude can keep working while it finishes, instead of the whole conversation pausing. The same capability reached Claude Managed Agents in beta. In plain terms, agents built on Claude can now do other useful work during the minutes a database query, build or approval takes.</p>
 <p class="source">Source: <a href="https://platform.claude.com/docs/en/release-notes/overview">Anthropic Claude Platform release notes</a></p></article>
 </div>
 
 <h2 id="policy">Policy &amp; Business</h2><div class="stories">
 <article class="story"><p class="section-label">Policy &amp; Business</p><h3>Four companies pledge portable agent context</h3>
+<figure class="diagram"><img src="../images/2026-12-11/portable-context.svg" alt="Diagram of an agent setup moving through shared standards from one agent to another" loading="lazy"><figcaption>What would move with you — and what would not. <span class="credit">Diagram: The Context Window</span></figcaption></figure>
 <p>Nvidia, OpenAI, Microsoft and Notion published a joint letter on December 7 committing to standards for “interoperable context” — letting a customer move an agent’s knowledge base, plug-ins, skills, instructions and documents between competing agents without rebuilding them. Conversation histories, memories and personalization need not be made portable, the companies said. This is a commitment and a working group, not a finished standard or a shipped feature.</p>
 <p class="source">Source: <a href="https://www.pymnts.com/news/artificial-intelligence/2026/tech-giants-team-up-to-make-ai-data-portable/">PYMNTS</a></p></article>
 
 <article class="story"><p class="section-label">Policy &amp; Business</p><h3>OpenAI puts numbers on a ChatGPT query’s footprint</h3>
+<figure class="diagram"><img src="../images/2026-12-11/query-footprint.svg" alt="Chart of query electricity use: 0.33 watt-hours median versus 2.9 watt-hours average, with water figures" loading="lazy"><figcaption>Median versus average: long jobs pull the average up. <span class="credit">Diagram: The Context Window, from OpenAI's measurement</span></figcaption></figure>
 <p>OpenAI published its own measurement of ChatGPT and Codex queries from July 2026: a median query used 0.33 watt-hours of electricity and 0.002 milliliters of water at the data center, while the average query used 2.9 watt-hours and 0.97 milliliters, pulled up by a small share of long jobs. Counting the water used to generate the electricity at U.S. sites raises the median to 0.91 milliliters. OpenAI notes the limits itself: just over a quarter of its inference capacity, one month, and no training, API traffic, construction or chip manufacturing in the headline figures.</p>
 <p class="source">Source: <a href="https://openai.com/index/how-much-water-and-electricity-does-ai-use/">OpenAI</a></p></article>
 </div>
