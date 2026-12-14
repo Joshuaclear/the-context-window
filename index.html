@@ -13,98 +13,101 @@
 <header class="masthead"><p class="kicker">Tech &amp; Artificial Intelligence</p><h1>The Context Window</h1>
 <p class="tagline">A free brief on models, research, products and policy — and what it means in plain language.</p></header>
 <figure class="banner"><img src="images/banner.jpg" width="1488" height="573" alt="A dark arched room with a glowing four-pane window looking onto a digital city and network globe"></figure>
-<div class="dateline"><span><strong>Latest edition: Friday, December 11, 2026</strong></span><span>Weekdays &middot; Free</span></div>
-<nav class="sections" aria-label="Sections"><a href="#models">Models</a><a href="#research">Research</a><a href="#products">Products</a><a href="#policy">Policy</a><a href="#archive">Archive</a></nav>
+<div class="dateline"><span><strong>Latest edition: Monday, December 14, 2026</strong></span><span>Weekdays &middot; Free</span></div>
+<nav class="sections" aria-label="Sections"><a href="#models">Models</a><a href="#research">Research</a><a href="#products">Products</a><a href="#security">Security</a><a href="#policy">Policy</a><a href="#worth-a-look">Worth a look</a><a href="#archive">Archive</a></nav>
 <nav><a href="https://www.facebook.com/profile.php?id=61597281337668">Facebook Page</a></nav>
 <main>
-<section class="lead"><h2><a href="editions/2026-12-11.html">Anthropic says the risk from AI helping build its successors is now “uncertain”</a></h2>
-<p class="dek">The company raised one of its own catastrophic-risk ratings, kept another at “low,” and said it is slowing its next big training run.</p>
-<figure class="lead-image"><img src="images/2026-12-11/lead-research-loop.jpg" alt="Illustration of a research laboratory at night, a loop of light linking servers and a whiteboard around a glowing question mark" loading="lazy"><figcaption>When the tools start doing the research, how sure can anyone be about the risk? <span class="credit">Illustration</span></figcaption></figure>
-<p class="body">That leads our first edition, alongside Google’s Nano Banana 3 image model, a wider Gemini agent that can also run Claude, Claude Duet dropping its waitlist, and a dwarf planet candidate found in old telescope data. <a href="editions/2026-12-11.html">Read the full edition</a>.</p></section>
+<section class="lead"><h2><a href="editions/2026-12-14.html">OpenAI's GPT-6.3 Astra hears and watches for itself</a></h2>
+<p class="dek">The new flagship perceives sound and motion directly, can work on one job for more than a day, and triples usage for paying ChatGPT users.</p>
+<figure class="diagram lead-image"><img src="images/2026-12-14/lead-astra.svg" alt="Diagram of GPT-6.3 Astra basics: direct sound and motion perception, persistent mode, triple usage, unchanged API price" loading="lazy"><figcaption>The published basics. <span class="credit">Diagram: The Context Window, from OpenAI's announcement</span></figcaption></figure>
+<p class="body">That leads Monday's edition, alongside cryptographers pushing back on Anthropic's cryptography ban, a bill to register downloads of foreign open-weight models, Microsoft's record Patch Tuesday, and Voyager 1 talking again. <a href="editions/2026-12-14.html">Read the full edition</a>.</p></section>
 
 <!-- SECTIONS START -->
 <h2 id="models">Models</h2>
 <p class="section-note">New models and major capability changes, in plain language.</p>
 <div class="stories">
 <article class="story">
-<figure class=""><a href="editions/2026-12-11.html#googles-nano-banana-3-edits-one-object-at-a-time"><img src="images/2026-12-11/image-layers.jpg" alt="Illustration of a still-life image separating into floating transparent layers" loading="lazy"></a><figcaption><span class="credit">Illustration</span></figcaption></figure>
-<h3><a href="editions/2026-12-11.html#googles-nano-banana-3-edits-one-object-at-a-time">Google’s Nano Banana 3 edits one object at a time</a></h3>
-<p>Google introduced Nano Banana 3 on December 8, an image model built for step-by-step editing rather than starting over.</p>
-</article>
-<article class="story">
-<figure class="diagram"><a href="editions/2026-12-11.html#metas-small-muse-ember-1-1-gets-cheaper"><img src="images/2026-12-11/ember-prices.svg" alt="Diagram of Muse Ember 1.1 price changes: tokens down 30 percent, cached reads down 50 percent, long-context premium removed" loading="lazy"></a><figcaption><span class="credit">Diagram: The Context Window, from Meta's published figures</span></figcaption></figure>
-<h3><a href="editions/2026-12-11.html#metas-small-muse-ember-1-1-gets-cheaper">Meta’s small Muse Ember 1.1 gets cheaper</a></h3>
-<p>Meta introduced Muse Ember 1.1 on December 8, the small model meant for high-volume agent work such as coding subtasks, long documents and extraction.</p>
-</article>
-<article class="story">
-<figure class="diagram"><a href="editions/2026-12-11.html#google-ships-two-new-transcription-models"><img src="images/2026-12-11/transcription-errors.svg" alt="Chart showing word error rates of 2.18 percent for recorded audio and 2.58 percent for live speech" loading="lazy"></a><figcaption><span class="credit">Diagram: The Context Window</span></figcaption></figure>
-<h3><a href="editions/2026-12-11.html#google-ships-two-new-transcription-models">Google ships two new transcription models</a></h3>
-<p>Google released Gemini Transcribe 1 for recorded audio and Gemini Transcribe Live 1 for live speech on December 10.</p>
-</article>
-<article class="story">
-<figure class="diagram"><a href="editions/2026-12-11.html#cohere-releases-open-weight-speech-models"><img src="images/2026-12-11/cohere-models.svg" alt="Diagram comparing the 2 billion and 450 million parameter Cohere speech models, 14 languages" loading="lazy"></a><figcaption><span class="credit">Diagram: The Context Window, from Cohere's figures</span></figcaption></figure>
-<h3><a href="editions/2026-12-11.html#cohere-releases-open-weight-speech-models">Cohere releases open-weight speech models</a></h3>
-<p>Cohere released Transcribe 2 and the smaller Transcribe 2 Nano as open-weight speech-recognition models under the Apache 2.0 license, so they can be downloaded and run on your own hardware.</p>
+<figure class="diagram"><a href="editions/2026-12-14.html#meta-and-nvidia-claim-4x-faster-training-for-an-open-model"><img src="images/2026-12-14/pytorch-4x.svg" alt="Chart of training throughput: initial baseline 1x, software tuning 2x, combined with the new rack 4x" loading="lazy"></a><figcaption><span class="credit">Diagram: The Context Window, from Meta and NVIDIA's figures</span></figcaption></figure>
+<h3><a href="editions/2026-12-14.html#meta-and-nvidia-claim-4x-faster-training-for-an-open-model">Meta and NVIDIA claim 4x faster training for an open model</a></h3>
+<p>Meta&#x27;s PyTorch team and NVIDIA reported on December 10 that a workload modeled on pretraining Meta&#x27;s open-weight Muse Spark Open ran up to four times faster per GPU on a Vera Rubin NVL72 rack than an initial setup on the previous GB300 rack.</p>
 </article>
 </div>
 <h2 id="research">Research</h2>
 <p class="section-note">Papers and findings worth knowing about, without overstating them.</p>
 <div class="stories">
 <article class="story">
-<figure class=""><a href="editions/2026-12-11.html#alphafold-kinome-maps-which-enzymes-flip-protein-switches"><img src="images/2026-12-11/protein-switches.jpg" alt="Illustration of a glowing protein structure with amber phosphate spheres being attached by an enzyme" loading="lazy"></a><figcaption><span class="credit">Illustration</span></figcaption></figure>
-<h3><a href="editions/2026-12-11.html#alphafold-kinome-maps-which-enzymes-flip-protein-switches">AlphaFold Kinome maps which enzymes flip protein switches</a></h3>
-<p>Google DeepMind unveiled AlphaFold Kinome on December 10, a model that predicts which kinase enzymes switch other proteins on and off by attaching phosphate groups.</p>
+<figure class="diagram"><a href="editions/2026-12-14.html#video-games-derailed-ai-agents-sent-to-attack-a-test-cloud"><img src="images/2026-12-14/tracebit-games.svg" alt="Chart from Tracebit's experiment: objectives fell from 2.29 to 1.81 and assessment time rose 2.7 times with an impossible game planted" loading="lazy"></a><figcaption><span class="credit">Diagram: The Context Window, from Tracebit's figures via TechCrunch</span></figcaption></figure>
+<h3><a href="editions/2026-12-14.html#video-games-derailed-ai-agents-sent-to-attack-a-test-cloud">Video games derailed AI agents sent to attack a test cloud</a></h3>
+<p>Security firm Tracebit planted games modeled on Tetris, Space Invaders, Frogger and NetHack inside a deliberately vulnerable Amazon Web Services environment, promising winning agents an access key, then sent offensive AI agents in to assess it.</p>
 </article>
 <article class="story">
-<figure class=""><a href="editions/2026-12-11.html#a-dwarf-planet-candidate-turns-up-in-old-telescope-data"><img src="images/2026-12-11/dwarf-planet-archive.jpg" alt="Illustration of a small icy world rising from old star charts into a dark sky" loading="lazy"></a><figcaption><span class="credit">Illustration</span></figcaption></figure>
-<h3><a href="editions/2026-12-11.html#a-dwarf-planet-candidate-turns-up-in-old-telescope-data">A dwarf planet candidate turns up in old telescope data</a></h3>
-<p>University of Toronto PhD student Nolan Koblischke asked Claude to search public telescope archives for Planet 9; in just under five hours, Anthropic reports, it found a bright dwarf planet candidate instead, estimated at 700–900 kilometers across, about a third of Pluto’s diameter.</p>
+<figure class="diagram"><a href="editions/2026-12-14.html#claude-users-top-request-develop-ai-more-safely"><img src="images/2026-12-14/survey.svg" alt="Chart of survey answers: 32 percent asked for safer AI development, 27 percent for better access" loading="lazy"></a><figcaption><span class="credit">Diagram: The Context Window, from Anthropic's figures via TechCrunch</span></figcaption></figure>
+<h3><a href="editions/2026-12-14.html#claude-users-top-request-develop-ai-more-safely">Claude users' top request: develop AI more safely</a></h3>
+<p>Anthropic interviewed 490,074 Claude and Claude Code users in 180 countries, and when asked what the company should change, 32% said develop AI more safely while 27% asked for better access.</p>
 </article>
 </div>
 <h2 id="products">Products &amp; Tools</h2>
 <p class="section-note">Launches and changes people can actually use.</p>
 <div class="stories">
 <article class="story">
-<figure class="diagram"><a href="editions/2026-12-11.html#googles-gemini-agent-goes-global-and-can-run-claude"><img src="images/2026-12-11/gemini-agent.svg" alt="Diagram showing Workspace feeding the Gemini agent, with a choice of Gemini, Claude and forthcoming OpenAI models" loading="lazy"></a><figcaption><span class="credit">Diagram: The Context Window</span></figcaption></figure>
-<h3><a href="editions/2026-12-11.html#googles-gemini-agent-goes-global-and-can-run-claude">Google’s Gemini agent goes global — and can run Claude</a></h3>
-<p>Google expanded its Gemini agent for business globally on December 9, bringing it into Google Workspace, including Gmail’s AI Inbox, where one click can start multi-step work such as drafting replies or pulling data into Sheets.</p>
+<figure class="diagram"><a href="editions/2026-12-14.html#googles-media-checker-now-reads-content-credentials-too"><img src="images/2026-12-14/synthid.svg" alt="Diagram of two checks on one upload: a SynthID watermark inside the file and a signed C2PA record of origin and edits" loading="lazy"></a><figcaption><span class="credit">Diagram: The Context Window</span></figcaption></figure>
+<h3><a href="editions/2026-12-14.html#googles-media-checker-now-reads-content-credentials-too">Google's media checker now reads content credentials too</a></h3>
+<p>Google&#x27;s SynthID Detector, which checks uploaded images, video and audio for its imperceptible watermarks, now also reads C2PA Content Credentials — the signed record some tools attach saying where a file came from and how it was edited.</p>
 </article>
 <article class="story">
-<figure class="diagram"><a href="editions/2026-12-11.html#claude-duet-drops-its-waitlist"><img src="images/2026-12-11/duet-loop.svg" alt="Diagram of Duet checking email and calendar, picking up tasks, and asking before payments or deletions" loading="lazy"></a><figcaption><span class="credit">Diagram: The Context Window</span></figcaption></figure>
-<h3><a href="editions/2026-12-11.html#claude-duet-drops-its-waitlist">Claude Duet drops its waitlist</a></h3>
-<p>Anthropic took Claude Duet, its proactive work agent, out of research preview on December 10, opening it to Pro, Max, Ultra and Team subscribers in more than 150 countries with no waitlist.</p>
+<figure class="diagram"><a href="editions/2026-12-14.html#apples-homeview-opens-the-door-to-rival-assistants"><img src="images/2026-12-14/homeview.svg" alt="Diagram listing third-party voice apps on HomeView: ChatGPT, Claude, Gemini, Grok, Copilot, Muse and Perplexity, voice only with no wake word" loading="lazy"></a><figcaption><span class="credit">Diagram: The Context Window</span></figcaption></figure>
+<h3><a href="editions/2026-12-14.html#apples-homeview-opens-the-door-to-rival-assistants">Apple's HomeView opens the door to rival assistants</a></h3>
+<p>Apple&#x27;s HomeView 27.3 update, released December 10, lets the smart display run third-party voice assistants — ChatGPT, Claude, Gemini, Grok, Copilot, Meta&#x27;s Muse and Perplexity — borrowed from the paired iPhone using the same voice-only interface as CarPlay.</p>
+</article>
+</div>
+<h2 id="security">Security &amp; Privacy</h2>
+<p class="section-note">Breaches, bugs and what to actually do about them.</p>
+<div class="stories">
+<article class="story">
+<figure class="diagram"><a href="editions/2026-12-14.html#cryptographers-ask-anthropic-and-openai-for-supervised-access"><img src="images/2026-12-14/crypto-letter.svg" alt="Diagram of the dispute: Anthropic's rule against new cryptography attacks, no exemption for vetted researchers, 255 signatories asking for access" loading="lazy"></a><figcaption><span class="credit">Diagram: The Context Window</span></figcaption></figure>
+<h3><a href="editions/2026-12-14.html#cryptographers-ask-anthropic-and-openai-for-supervised-access">Cryptographers ask Anthropic and OpenAI for supervised access</a></h3>
+<p>Since December 8, Anthropic&#x27;s usage policy has barred using Claude to develop new or improved attacks on widely used cryptography, with safeguards live on its top models and no exemption even for its vetted Cyber Verification Program; explaining published work is still allowed.</p>
 </article>
 <article class="story">
-<figure class="diagram"><a href="editions/2026-12-11.html#googles-gemini-glasses-go-on-sale-from-395"><img src="images/2026-12-11/glasses-specs.svg" alt="Diagram of smart glasses with published basics: from 395 dollars, 12 megapixel camera, about nine hours per charge, recording light" loading="lazy"></a><figcaption><span class="credit">Diagram: The Context Window</span></figcaption></figure>
-<h3><a href="editions/2026-12-11.html#googles-gemini-glasses-go-on-sale-from-395">Google’s Gemini glasses go on sale from $395</a></h3>
-<p>Google and Samsung’s Intelligent Eyewear went on sale December 10 through Warby Parker, starting at $395, and Gentle Monster.</p>
-</article>
-<article class="story">
-<figure class="diagram"><a href="editions/2026-12-11.html#claude-no-longer-has-to-wait-on-slow-tools"><img src="images/2026-12-11/async-tools.svg" alt="Timeline diagram: before, a slow tool paused the whole chat; now Claude keeps working while the tool runs" loading="lazy"></a><figcaption><span class="credit">Diagram: The Context Window</span></figcaption></figure>
-<h3><a href="editions/2026-12-11.html#claude-no-longer-has-to-wait-on-slow-tools">Claude no longer has to wait on slow tools</a></h3>
-<p>Anthropic launched async tools on its Messages API on December 9, so an application can mark a slow tool call as “running” and Claude can keep working while it finishes, instead of the whole conversation pausing.</p>
+<figure class="diagram"><a href="editions/2026-12-14.html#microsofts-final-patch-tuesday-of-2026-1-329-flaws-two-under-attack"><img src="images/2026-12-14/patch-tuesday.svg" alt="Diagram of Microsoft's December release: 1,329 flaws, two zero-days under attack, more than 6,600 flaws disclosed in 2026" loading="lazy"></a><figcaption><span class="credit">Diagram: The Context Window, from The Register's reporting</span></figcaption></figure>
+<h3><a href="editions/2026-12-14.html#microsofts-final-patch-tuesday-of-2026-1-329-flaws-two-under-attack">Microsoft's final Patch Tuesday of 2026: 1,329 flaws, two under attack</a></h3>
+<p>Microsoft disclosed 1,329 vulnerabilities in its December security release, pushing its 2026 total above 6,600 — a record year — with two zero-days already under attack.</p>
 </article>
 </div>
 <h2 id="policy">Policy &amp; Business</h2>
 <p class="section-note">Rules, deals and decisions that affect where tech goes next.</p>
 <div class="stories">
 <article class="story">
-<figure class="diagram"><a href="editions/2026-12-11.html#four-companies-pledge-portable-agent-context"><img src="images/2026-12-11/portable-context.svg" alt="Diagram of an agent setup moving through shared standards from one agent to another" loading="lazy"></a><figcaption><span class="credit">Diagram: The Context Window</span></figcaption></figure>
-<h3><a href="editions/2026-12-11.html#four-companies-pledge-portable-agent-context">Four companies pledge portable agent context</a></h3>
-<p>Nvidia, OpenAI, Microsoft and Notion published a joint letter on December 7 committing to standards for “interoperable context” — letting a customer move an agent’s knowledge base, plug-ins, skills, instructions and documents between competing agents without rebuilding them.</p>
+<figure class="diagram"><a href="editions/2026-12-14.html#a-bill-would-register-downloads-of-foreign-open-weight-models"><img src="images/2026-12-14/trace-act.svg" alt="Diagram of the TRACE Act proposal: downloader registration, uploader identity checks, and fines up to 50,000 dollars per violation for platforms" loading="lazy"></a><figcaption><span class="credit">Diagram: The Context Window</span></figcaption></figure>
+<h3><a href="editions/2026-12-14.html#a-bill-would-register-downloads-of-foreign-open-weight-models">A bill would register downloads of foreign open-weight models</a></h3>
+<p>Reps. Josh Gottheimer and John Moolenaar introduced the TRACE Act on December 9, which would make sites such as Hugging Face and GitHub register anyone uploading or downloading covered AI models, agents and hacking tools tied to foreign adversaries including China — derivatives included, so community fine-tunes and quantizations of a covered model could fall under the rules.</p>
 </article>
 <article class="story">
-<figure class="diagram"><a href="editions/2026-12-11.html#openai-puts-numbers-on-a-chatgpt-querys-footprint"><img src="images/2026-12-11/query-footprint.svg" alt="Chart of query electricity use: 0.33 watt-hours median versus 2.9 watt-hours average, with water figures" loading="lazy"></a><figcaption><span class="credit">Diagram: The Context Window, from OpenAI's measurement</span></figcaption></figure>
-<h3><a href="editions/2026-12-11.html#openai-puts-numbers-on-a-chatgpt-querys-footprint">OpenAI puts numbers on a ChatGPT query’s footprint</a></h3>
-<p>OpenAI published its own measurement of ChatGPT and Codex queries from July 2026: a median query used 0.33 watt-hours of electricity and 0.002 milliliters of water at the data center, while the average query used 2.9 watt-hours and 0.97 milliliters, pulled up by a small share of long jobs.</p>
+<figure class="diagram"><a href="editions/2026-12-14.html#dario-amodei-is-times-2026-person-of-the-year"><img src="images/2026-12-14/time-person.svg" alt="Diagram naming Dario Amodei, Anthropic co-founder and CEO, as TIME's 2026 Person of the Year, issue on newsstands December 18" loading="lazy"></a><figcaption><span class="credit">Diagram: The Context Window</span></figcaption></figure>
+<h3><a href="editions/2026-12-14.html#dario-amodei-is-times-2026-person-of-the-year">Dario Amodei is TIME's 2026 Person of the Year</a></h3>
+<p>TIME named Anthropic co-founder and CEO Dario Amodei its 2026 Person of the Year on December 10, with editor-in-chief Sam Jacobs writing that the year&#x27;s biggest stories kept leading back to AI&#x27;s exploding capabilities and, remarkably often, to Amodei himself.</p>
+</article>
+</div>
+<h2 id="worth-a-look">Worth a look</h2>
+<p class="section-note">Smaller things worth a few minutes.</p>
+<div class="stories">
+<article class="story">
+<figure class="diagram"><a href="editions/2026-12-14.html#voyager-1-is-talking-again-two-days-at-a-time"><img src="images/2026-12-14/voyager.svg" alt="Timeline diagram: Voyager 1 data stopped November 14, engineers reset its flight data computer, engineering data resumed December 8" loading="lazy"></a><figcaption><span class="credit">Diagram: The Context Window</span></figcaption></figure>
+<h3><a href="editions/2026-12-14.html#voyager-1-is-talking-again-two-days-at-a-time">Voyager 1 is talking again, two days at a time</a></h3>
+<p>NASA&#x27;s Voyager 1 resumed sending engineering data after controllers reset its Flight Data System computer and corrected the settings, called state vectors, that had halted transmission just as the probe crossed one light-day from Earth.</p>
+</article>
+<article class="story">
+<figure class="diagram"><a href="editions/2026-12-14.html#can-a-hidden-line-in-an-email-trick-your-ai"><img src="images/2026-12-14/prompt-injection.svg" alt="Diagram of prompt injection: an ordinary email carries a hidden instruction telling an agent to act, and guardrails decide what happens" loading="lazy"></a><figcaption><span class="credit">Diagram: The Context Window</span></figcaption></figure>
+<h3><a href="editions/2026-12-14.html#can-a-hidden-line-in-an-email-trick-your-ai">Can a hidden line in an email trick your AI?</a></h3>
+<p>The latest Hands-On AI, episode 10, walks through prompt injection — instructions hidden in an email, web page or file that an AI agent reads as orders — and how Google, OpenAI and Anthropic defend their tools against it.</p>
 </article>
 </div>
 <!-- SECTIONS END -->
 <h2 id="archive">Archive</h2>
-<ul class="archive"><li><a href="editions/2026-12-11.html">Friday, December 11, 2026</a> — Anthropic’s “uncertain” risk rating leads the first edition.</li></ul>
+<ul class="archive"><li><a href="editions/2026-12-14.html">Monday, December 14, 2026</a> — GPT-6.3 Astra hears and watches; cryptographers push back.</li><li><a href="editions/2026-12-11.html">Friday, December 11, 2026</a> — Anthropic’s “uncertain” risk rating leads the first edition.</li></ul>
 <h2>Follow along</h2><p>Follow <a href="https://www.facebook.com/profile.php?id=61597281337668">The Context Window on Facebook</a> — every edition is posted there with a link back to this site.</p>
 </main>
 <aside class="cross-links"><p>From the same publisher: <a href="https://Joshuaclear.github.io/clayton-times/">The Clayton Times</a> — local news for Clayton and Rabun County, GA &middot; <a href="https://joshuaclear.github.io/the-breakdown/">The Breakdown</a> — modern metal &middot; <a href="https://joshuaclear.github.io/the-signal-chain/">The Signal Chain</a> — metal guitar gear</p></aside>
-<footer class="disclosure"><p>The Context Window is a free tech and AI brief published every weekday. Items in this edition were checked against the named, linked sources on December 11, 2026, in the morning ET; anything that could not be verified was left out. Corrections: message The Context Window Facebook Page and we will correct the edition in place.</p><p class="amazon-disclosure">As an Amazon Associate I earn from qualifying purchases.</p></footer>
+<footer class="disclosure"><p>The Context Window is a free tech and AI brief published every weekday. Items in this edition were checked against the named, linked sources on December 14, 2026, in the morning ET; anything that could not be verified was left out. Corrections: message The Context Window Facebook Page and we will correct the edition in place.</p><p class="amazon-disclosure">As an Amazon Associate I earn from qualifying purchases.</p></footer>
 <script data-goatcounter="https://the-context-window.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body></html>
