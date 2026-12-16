@@ -128,3 +128,6 @@ nav.sections a { white-space: normal; text-align: center; }
 article.story figure img { object-fit: contain; background: #111; }
 figure.wide img { object-fit: contain; background: #111; }
 figure.section-photo img { object-fit: contain; background: #111; }
+
+/* Lead diagram keeps natural ratio, no letterbox pillars (2026-12-16 visual check). */
+.lead figure.diagram img{aspect-ratio:auto;height:auto;background:transparent}
