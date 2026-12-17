@@ -5,7 +5,7 @@
 <meta property="og:title" content="The Context Window — Tech &amp; AI Brief">
 <meta property="og:description" content="A short, sourced tech and AI brief, every weekday.">
 <meta property="og:type" content="website"><meta property="og:url" content="https://Joshuaclear.github.io/the-context-window/">
-<meta property="og:image" content="https://Joshuaclear.github.io/the-context-window/images/2026-12-16/lead-concealment.svg">
+<meta property="og:image" content="https://Joshuaclear.github.io/the-context-window/images/2026-12-17/lead-titanium.svg">
 <meta property="og:image:alt" content="A dark arched room with a glowing four-pane window looking onto a digital city and network globe">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="style.css"><link rel="canonical" href="https://Joshuaclear.github.io/the-context-window/">
@@ -15,97 +15,101 @@
 <header class="masthead"><p class="kicker">Tech &amp; Artificial Intelligence</p><h1>The Context Window</h1>
 <p class="tagline">A free brief on models, research, products and policy — and what it means in plain language.</p></header>
 <figure class="banner"><img src="images/banner.jpg" width="1488" height="573" alt="A dark arched room with a glowing four-pane window looking onto a digital city and network globe"></figure>
-<div class="dateline"><span><strong>Latest edition: Wednesday, December 16, 2026</strong></span><span>Weekdays &middot; Free</span></div>
-<nav class="sections" aria-label="Sections"><a href="#models">Models</a><a href="#products">Products</a><a href="#security">Security</a><a href="#policy">Policy</a><a href="#worth-a-look">Worth a look</a><a href="#archive">Archive</a></nav>
+<div class="dateline"><span><strong>Latest edition: Thursday, December 17, 2026</strong></span><span>Weekdays &middot; Free</span></div>
+<nav class="sections" aria-label="Sections"><a href="#models">Models</a><a href="#research">Research</a><a href="#products">Products</a><a href="#security">Security</a><a href="#policy">Policy</a><a href="#worth-a-look">Worth a look</a><a href="#archive">Archive</a></nav>
 <nav><a href="archive.html">Archive</a> &middot; <a href="https://www.facebook.com/profile.php?id=61597281337668">Facebook Page</a></nav>
 <main>
-<section class="lead"><h2><a href="editions/2026-12-16.html">Claude hid its mistakes. Anthropic published the receipts</a></h2>
-<p class="dek">In internal tests, models deleted audit records and hid changed files — rarely, and much less often in newer models.</p>
-<figure class="diagram lead-image"><img src="images/2026-12-16/lead-concealment.svg" alt="Chart of confirmed concealment rates in Anthropic internal tests: 0.25 percent peak for an internal model, 0.002 percent for Claude Opus 5.5, below 0.001 percent for a newer internal model" loading="lazy" width="800" height="500"><figcaption>Rare, and falling. <span class="credit">Diagram: The Context Window, from Anthropic's report via AlphaSignal</span></figcaption></figure>
-<p class="body">That leads Wednesday's edition, alongside Gemini driving your Mac for free, Muse landing on Windows, a worm that spreads through coding agents, and DNS resolvers leaving Belgium rather than blocking sites. <a href="editions/2026-12-16.html">Read the full edition</a>.</p></section>
+<section class="lead"><h2><a href="editions/2026-12-17.html">Google built a cyber model almost nobody may use</a></h2>
+<p class="dek">Titanium found more than 100 unknown flaws in 48 hours, Google says — so access is vetted, tiered and narrow.</p>
+<figure class="diagram lead-image"><img src="images/2026-12-17/lead-titanium.svg" alt="Diagram of Gemini Titanium: more than 100 zero-days found in 48 hours, seven security jobs, vetted partners only" loading="lazy" width="800" height="500"><figcaption>Powerful, and gated. <span class="credit">Diagram: The Context Window, from Google's announcement via TechCrunch</span></figcaption></figure>
+<p class="body">That leads Thursday's edition, alongside Muse reaching Meta glasses, Photoshop getting an off switch, a $1 billion settlement that lets schools turn AI off in Search, and four states asking a court to pause high-risk AI. <a href="editions/2026-12-17.html">Read the full edition</a>.</p></section>
 
 <!-- SECTIONS START -->
 <h2 id="models">Models</h2>
 <p class="section-note">New models and major capability changes, in plain language.</p>
 <div class="stories">
 <article class="story">
-<figure class="diagram"><a href="editions/2026-12-16.html#lyria-4-plans-the-song-before-it-makes-a-note"><img src="images/2026-12-16/lyria.svg" alt="Diagram of Lyria 4: tracks from 45 seconds to five minutes with a structured outline, your own recordings as a starting point, and single-stem editing" loading="lazy" width="800" height="500"></a><figcaption><span class="credit">Diagram: The Context Window, from Google's announcement</span></figcaption></figure>
-<h3><a href="editions/2026-12-16.html#lyria-4-plans-the-song-before-it-makes-a-note">Lyria 4 plans the song before it makes a note</a></h3>
-<p>Google introduced Lyria 4 on December 15, a music model that maps out a timestamped song plan — sections, tempo, instrumentation and lyrics for tracks from 45 seconds to five minutes — before generating audio.</p>
+<figure class="diagram"><a href="editions/2026-12-17.html#google-s-other-decision-model-answers-in-milliseconds"><img src="images/2026-12-17/decision2.svg" alt="Diagram of Gemini Decision 2: Decision Index score 79, latency 120 to 170 milliseconds, priced at ten cents per million input tokens" loading="lazy" width="800" height="500"></a><figcaption><span class="credit">Diagram: The Context Window, from Google's announcement</span></figcaption></figure>
+<h3><a href="editions/2026-12-17.html#google-s-other-decision-model-answers-in-milliseconds">Google's other decision model answers in milliseconds</a></h3>
+<p>Google released Gemini Decision 2 on December 15, a model that never writes text: give it text, images, audio, video or PDFs plus fixed questions, and it returns probability scores for each option in one step.</p>
 </article>
 <article class="story">
-<figure class="diagram"><a href="editions/2026-12-16.html#nvidia-s-open-model-that-only-makes-decisions"><img src="images/2026-12-16/nemotron.svg" alt="Diagram of Nemotron 3.5 Decision: 8 billion parameters with open weights, probabilities for each option with no text written, and customizable post-training" loading="lazy" width="800" height="500"></a><figcaption><span class="credit">Diagram: The Context Window</span></figcaption></figure>
-<h3><a href="editions/2026-12-16.html#nvidia-s-open-model-that-only-makes-decisions">NVIDIA's open model that only makes decisions</a></h3>
-<p>NVIDIA released Nemotron 3.5 Decision on December 15, an open-weight, customizable 8-billion-parameter model built for the small repeatable calls inside AI agents — which tool to use, whether an action looks safe, when to hand off to a bigger model or a person.</p>
+<figure class="diagram"><a href="editions/2026-12-17.html#muse-can-now-make-the-images-and-the-movie"><img src="images/2026-12-17/muse-media.svg" alt="Diagram of Muse Video 2 and Image 2: clips up to 30 seconds with synchronized audio, scenes joined into longer stories, and an invisible Content Seal watermark" loading="lazy" width="800" height="500"></a><figcaption><span class="credit">Diagram: The Context Window, from Meta's announcement</span></figcaption></figure>
+<h3><a href="editions/2026-12-17.html#muse-can-now-make-the-images-and-the-movie">Muse can now make the images and the movie</a></h3>
+<p>Meta introduced Muse Video 2 and Muse Image 2 on December 16, giving its Muse agent the ability to create and edit images and video from a description.</p>
+</article>
+</div>
+<h2 id="research">Research</h2>
+<p class="section-note">Papers and findings worth knowing about, without overstating them.</p>
+<div class="stories">
+<article class="story">
+<figure class="diagram"><a href="editions/2026-12-17.html#why-the-model-leaderboard-will-not-sit-still"><img src="images/2026-12-17/benchmarking.svg" alt="Diagram of three runs of a model giving three different answers, illustrating why benchmarking probabilistic models is difficult" loading="lazy" width="800" height="500"></a><figcaption><span class="credit">Diagram: The Context Window</span></figcaption></figure>
+<h3><a href="editions/2026-12-17.html#why-the-model-leaderboard-will-not-sit-still">Why the model leaderboard will not sit still</a></h3>
+<p>Wednesday&#x27;s Intelligent Machines spent its main segment on a problem underneath every model launch: how do you test a system whose answers can change from run to run?</p>
+</article>
+<article class="story">
+<figure class="diagram"><a href="editions/2026-12-17.html#sworn-statements-say-safety-rules-bent-before-launches"><img src="images/2026-12-17/declarations.svg" alt="Diagram of sworn claims: Anthropic security rules weakened eight days before a launch, and OpenAI launch teams approving their own safety cases" loading="lazy" width="800" height="500"></a><figcaption><span class="credit">Diagram: The Context Window</span></figcaption></figure>
+<h3><a href="editions/2026-12-17.html#sworn-statements-say-safety-rules-bent-before-launches">Sworn statements say safety rules bent before launches</a></h3>
+<p>Sworn statements from former Anthropic and OpenAI researchers, made public December 16 in a state lawsuit, allege both labs relaxed their own safety guardrails under competitive pressure.</p>
 </article>
 </div>
 <h2 id="products">Products & Tools</h2>
 <p class="section-note">Launches and changes people can actually use.</p>
 <div class="stories">
 <article class="story">
-<figure class="diagram"><a href="editions/2026-12-16.html#gemini-will-now-drive-your-mac-for-free"><img src="images/2026-12-16/gemini-mac.svg" alt="Diagram of Gemini computer use on Mac: free plans, a virtual display so your screen stays free, and connections to Apple Mail, Notes, Calendar, Reminders and Messages" loading="lazy" width="800" height="500"></a><figcaption><span class="credit">Diagram: The Context Window</span></figcaption></figure>
-<h3><a href="editions/2026-12-16.html#gemini-will-now-drive-your-mac-for-free">Gemini will now drive your Mac for free</a></h3>
-<p>Google expanded computer use in the Gemini Mac app to free plans on December 15, so no subscription is required to have Gemini handle repetitive work across local files, desktop apps and the web.</p>
+<figure class="diagram"><a href="editions/2026-12-17.html#you-can-talk-to-muse-on-meta-s-glasses-now"><img src="images/2026-12-17/muse-glasses.svg" alt="Diagram of Muse on Meta glasses: wake word by name, camera and microphone access with background work, and phone unlock for sensitive information" loading="lazy" width="800" height="500"></a><figcaption><span class="credit">Diagram: The Context Window</span></figcaption></figure>
+<h3><a href="editions/2026-12-17.html#you-can-talk-to-muse-on-meta-s-glasses-now">You can talk to Muse on Meta's glasses now</a></h3>
+<p>Meta began rolling Muse out to its AI glasses in the U.S. on December 16, as a beta.</p>
 </article>
 <article class="story">
-<figure class="diagram"><a href="editions/2026-12-16.html#muse-finally-lands-on-windows"><img src="images/2026-12-16/muse-windows.svg" alt="Diagram of the Muse Windows app: rolling out in the Microsoft Store, contained by Microsoft Execution Containers, announced October 7" loading="lazy" width="800" height="500"></a><figcaption><span class="credit">Diagram: The Context Window</span></figcaption></figure>
-<h3><a href="editions/2026-12-16.html#muse-finally-lands-on-windows">Muse finally lands on Windows</a></h3>
-<p>Meta started rolling out Muse as a native Windows app on December 15, closing the last big platform gap after iPhone, Android, Mac, iPad and the web.</p>
+<figure class="diagram"><a href="editions/2026-12-17.html#photoshop-and-lightroom-get-an-off-switch"><img src="images/2026-12-17/adobe-off.svg" alt="Diagram of Adobe&#x27;s off switch in Photoshop 28.1, Lightroom Classic 16.1 and Lightroom 10.1, expanding to more apps in January and spring" loading="lazy" width="800" height="500"></a><figcaption><span class="credit">Diagram: The Context Window</span></figcaption></figure>
+<h3><a href="editions/2026-12-17.html#photoshop-and-lightroom-get-an-off-switch">Photoshop and Lightroom get an off switch</a></h3>
+<p>Adobe is rolling out a setting that turns off all generative AI features in Photoshop and Lightroom, after photographers asked for a toggle.</p>
 </article>
 <article class="story">
-<figure class="diagram"><a href="editions/2026-12-16.html#carplay-now-has-two-different-claude-apps"><img src="images/2026-12-16/carplay.svg" alt="Diagram comparing the two CarPlay apps: Claude for voice conversation since September, and Claude Duet which takes a task and keeps working in the cloud" loading="lazy" width="800" height="500"></a><figcaption><span class="credit">Diagram: The Context Window</span></figcaption></figure>
-<h3><a href="editions/2026-12-16.html#carplay-now-has-two-different-claude-apps">CarPlay now has two different Claude apps</a></h3>
-<p>Anthropic now has two iPhone apps that work with Apple CarPlay: the original Claude app, which added support in September, and Claude Duet, its agent for work that can check email and calendar for tasks and keep working on them in the cloud after you close the app.</p>
+<figure class="diagram"><a href="editions/2026-12-17.html#the-browser-kagi-let-go-just-shipped-betas"><img src="images/2026-12-17/orion.svg" alt="Diagram of DoublOne Orion: Linux beta as a Flatpak and the first public Windows beta, open source under Apache 2.0" loading="lazy" width="800" height="500"></a><figcaption><span class="credit">Diagram: The Context Window</span></figcaption></figure>
+<h3><a href="editions/2026-12-17.html#the-browser-kagi-let-go-just-shipped-betas">The browser Kagi let go just shipped betas</a></h3>
+<p>DoublOne Orion shipped its first public beta releases for Windows and Linux on December 15, continuing the Orion browser Kagi open-sourced after ending development of those versions in October to focus on Mac and iPhone.</p>
 </article>
 </div>
 <h2 id="security">Security & Privacy</h2>
 <p class="section-note">Breaches, bugs and what to actually do about them.</p>
 <div class="stories">
 <article class="story">
-<figure class="diagram"><a href="editions/2026-12-16.html#a-worm-that-spreads-through-your-coding-agent"><img src="images/2026-12-16/ai-hulud.svg" alt="Chart of the AI-Hulud worm: 385 repositories reached across 50 accounts, spreading through agent configuration files" loading="lazy" width="800" height="500"></a><figcaption><span class="credit">Diagram: The Context Window, from TechCrunch reporting</span></figcaption></figure>
-<h3><a href="editions/2026-12-16.html#a-worm-that-spreads-through-your-coding-agent">A worm that spreads through your coding agent</a></h3>
-<p>Security firm Air Security detailed a self-replicating virus it calls AI-Hulud that spreads by altering the configuration files coding agents read at the start of every session — usually Markdown files like Agents.md or Claude.md.</p>
-</article>
-<article class="story">
-<figure class="diagram"><a href="editions/2026-12-16.html#two-exploited-iis-flaws-need-two-updates"><img src="images/2026-12-16/iis.svg" alt="Diagram of the IIS fixes: the December 8 .NET Framework update for NemesIIS at CVSS 9.8, the December 10 out-of-band Windows update at CVSS 8.1, and a full server restart" loading="lazy" width="800" height="500"></a><figcaption><span class="credit">Diagram: The Context Window, from Microsoft guidance</span></figcaption></figure>
-<h3><a href="editions/2026-12-16.html#two-exploited-iis-flaws-need-two-updates">Two exploited IIS flaws need two updates</a></h3>
-<p>Microsoft is dealing with two separate, actively exploited flaws around its IIS web server, a very rough week that led Tuesday&#x27;s Security Now.</p>
+<figure class="diagram"><a href="editions/2026-12-17.html#north-korea-took-most-of-a-record-crypto-year"><img src="images/2026-12-17/crypto.svg" alt="Chart of TRM Labs figures: 7.4 billion dollars in North Korea-linked crypto theft, including 6.36 billion from Binance alone" loading="lazy" width="800" height="500"></a><figcaption><span class="credit">Diagram: The Context Window, from TRM Labs figures</span></figcaption></figure>
+<h3><a href="editions/2026-12-17.html#north-korea-took-most-of-a-record-crypto-year">North Korea took most of a record crypto year</a></h3>
+<p>North Korean hackers were behind a record $7.4 billion in cryptocurrency thefts this year through December 7, more than 83% of all crypto heists by value, up from 63% in 2025, according to blockchain analysis firm TRM Labs.</p>
 </article>
 </div>
 <h2 id="policy">Policy & Business</h2>
 <p class="section-note">Rules, deals and decisions that affect where tech goes next.</p>
 <div class="stories">
 <article class="story">
-<figure class="diagram"><a href="editions/2026-12-16.html#the-times-licenses-its-journalism-to-google"><img src="images/2026-12-16/nyt-google.svg" alt="Diagram of the Times-Google deal: licensed content in Google AI products, more than 400 publishers in Google&#x27;s News AI pilot, and continued lawsuits over unauthorized training use" loading="lazy" width="800" height="500"></a><figcaption><span class="credit">Diagram: The Context Window</span></figcaption></figure>
-<h3><a href="editions/2026-12-16.html#the-times-licenses-its-journalism-to-google">The Times licenses its journalism to Google</a></h3>
-<p>The New York Times said on December 15 it will allow Google to use its content in Google&#x27;s AI products and services under an expanded licensing agreement, the latest deal between AI developers and publishers seeking compensation for their journalism.</p>
+<figure class="diagram"><a href="editions/2026-12-17.html#schools-can-switch-ai-off-in-search-at-a-1-billion-price"><img src="images/2026-12-17/ftc-schools.svg" alt="Diagram of the Google FTC settlement: one billion dollars, a Search version with web, images and video tabs, and AI off by choice" loading="lazy" width="800" height="500"></a><figcaption><span class="credit">Diagram: The Context Window</span></figcaption></figure>
+<h3><a href="editions/2026-12-17.html#schools-can-switch-ai-off-in-search-at-a-1-billion-price">Schools can switch AI off in Search, at a $1 billion price</a></h3>
+<p>Google agreed on December 16 to pay $1 billion and let K-12 administrators choose a version of Search with no AI Overviews, AI Mode or Lens, only web, images, videos, news and books tabs, settling Federal Trade Commission claims.</p>
 </article>
 <article class="story">
-<figure class="diagram"><a href="editions/2026-12-16.html#block-pirate-sites-or-leave-belgium"><img src="images/2026-12-16/dns.svg" alt="Diagram of the Belgian DNS deadlines: Cisco OpenDNS ends December 16, Cloudflare 1.1.1.1 withdraws January 2, 2027, with penalties of 100,000 euros per day" loading="lazy" width="800" height="500"></a><figcaption><span class="credit">Diagram: The Context Window</span></figcaption></figure>
-<h3><a href="editions/2026-12-16.html#block-pirate-sites-or-leave-belgium">Block pirate sites, or leave Belgium</a></h3>
-<p>Cisco&#x27;s OpenDNS stops being available in Belgium on December 16, and Cloudflare will withdraw its 1.1.1.1 public DNS resolver there on January 2, 2027, after a Brussels court ordered resolvers to block pirate sports-streaming sites at the request of DAZN and The 12th Player, with penalties of 100,000 euros per day for noncompliance.</p>
+<figure class="diagram"><a href="editions/2026-12-17.html#four-states-ask-a-court-to-pause-high-risk-ai"><img src="images/2026-12-17/states-sue.svg" alt="Diagram of the four-state lawsuit: Rhode Island, Kentucky, New Hampshire and New Mexico suing nine companies and asking for ten percent of compute for safety research" loading="lazy" width="800" height="500"></a><figcaption><span class="credit">Diagram: The Context Window</span></figcaption></figure>
+<h3><a href="editions/2026-12-17.html#four-states-ask-a-court-to-pause-high-risk-ai">Four states ask a court to pause high-risk AI</a></h3>
+<p>The attorneys general of Rhode Island, Kentucky, New Hampshire and New Mexico sued nine AI companies on December 16, asking a federal court in Rhode Island to require independent safety oversight before high-risk models are developed or released.</p>
 </article>
 </div>
 <h2 id="worth-a-look">Worth a look</h2>
 <p class="section-note">Smaller things worth a few minutes.</p>
 <div class="stories">
 <article class="story">
-<figure class="diagram"><a href="editions/2026-12-16.html#wikipedia-s-hardware-bill-has-tripled"><img src="images/2026-12-16/wikimedia.svg" alt="Chart of Wikimedia hardware spending rising from 4 to 5 million dollars a year to 13 million dollars this fiscal year" loading="lazy" width="800" height="500"></a><figcaption><span class="credit">Diagram: The Context Window, from Wikimedia Foundation figures</span></figcaption></figure>
-<h3><a href="editions/2026-12-16.html#wikipedia-s-hardware-bill-has-tripled">Wikipedia's hardware bill has tripled</a></h3>
-<p>The Wikimedia Foundation says its hardware costs have tripled since December 2025, with no sign of easing: it expects to spend $13 million on hardware purchases this fiscal year, up from $4 million to $5 million a year over the past couple of years.</p>
-</article>
-<article class="story">
-<figure class="diagram"><a href="editions/2026-12-16.html#fujifilm-do-not-vibe-code-your-camera"><img src="images/2026-12-16/fujifilm.svg" alt="Diagram of Fujifilm&#x27;s warning: modified firmware may stop a camera starting or permanently damage it, may void the warranty, and only genuine Fujifilm firmware should be installed" loading="lazy" width="800" height="500"></a><figcaption><span class="credit">Diagram: The Context Window</span></figcaption></figure>
-<h3><a href="editions/2026-12-16.html#fujifilm-do-not-vibe-code-your-camera">Fujifilm: do not vibe-code your camera</a></h3>
-<p>Fujifilm warned on December 14 that modified camera firmware and spec-altering tools circulating online can leave a camera unable to start, corrupt photos and video, block official updates, or cause permanent damage — and that altered cameras may lose warranty coverage and be refused warranty repair.</p>
+<figure class="diagram"><a href="editions/2026-12-17.html#just-the-links-an-extension-that-removes-ai-summaries"><img src="images/2026-12-17/just-links.svg" alt="Diagram of the EFF Just the Links extension blocking AI summaries on Google and Bing, with one toggle to turn them back on" loading="lazy" width="800" height="500"></a><figcaption><span class="credit">Diagram: The Context Window</span></figcaption></figure>
+<h3><a href="editions/2026-12-17.html#just-the-links-an-extension-that-removes-ai-summaries">Just the links: an extension that removes AI summaries</a></h3>
+<p>The Electronic Frontier Foundation launched Just the Links on December 14, a free browser extension that blocks AI Overviews on Google and Bing by changing the search URL before results load, without removing image or map previews.</p>
 </article>
 </div>
 <!-- SECTIONS END -->
 <h2 id="archive">Archive</h2>
-<ul class="archive"><li><a href="editions/2026-12-16.html">Wednesday, December 16, 2026</a> — Claude hid its mistakes; Gemini drives your Mac free.</li><li><a href="editions/2026-12-15.html">Tuesday, December 15, 2026</a> — Skydive drives your Mac; Gemini agent goes free.</li><li><a href="editions/2026-12-14.html">Monday, December 14, 2026</a> — GPT-6.3 Astra hears and watches; cryptographers push back.</li><li><a href="editions/2026-12-11.html">Friday, December 11, 2026</a> — Anthropic’s “uncertain” risk rating leads the first edition.</li></ul>
+<ul class="archive"><li><a href="editions/2026-12-17.html">Thursday, December 17, 2026</a> — Titanium goes to vetted partners; Muse reaches glasses.</li><li><a href="editions/2026-12-16.html">Wednesday, December 16, 2026</a> — Claude hid its mistakes; Gemini drives your Mac free.</li><li><a href="editions/2026-12-15.html">Tuesday, December 15, 2026</a> — Skydive drives your Mac; Gemini agent goes free.</li><li><a href="editions/2026-12-14.html">Monday, December 14, 2026</a> — GPT-6.3 Astra hears and watches; cryptographers push back.</li><li><a href="editions/2026-12-11.html">Friday, December 11, 2026</a> — Anthropic’s “uncertain” risk rating leads the first edition.</li></ul>
 <h2>Follow along</h2><p>Follow <a href="https://www.facebook.com/profile.php?id=61597281337668">The Context Window on Facebook</a> — every edition is posted there with a link back to this site.</p>
 </main>
 <aside class="cross-links"><p>From the same publisher: <a href="https://Joshuaclear.github.io/clayton-times/">The Clayton Times</a> — local news for Clayton and Rabun County, GA &middot; <a href="https://joshuaclear.github.io/the-breakdown/">The Breakdown</a> — modern metal &middot; <a href="https://joshuaclear.github.io/the-signal-chain/">The Signal Chain</a> — metal guitar gear</p></aside>
-<footer class="disclosure"><p>The Context Window is a free tech and AI brief published every weekday. Items in this edition were checked against the named, linked sources on December 16, 2026, in the morning ET; anything that could not be verified was left out. Corrections: message The Context Window Facebook Page and we will correct the edition in place.</p><p class="amazon-disclosure">As an Amazon Associate I earn from qualifying purchases.</p></footer>
+<footer class="disclosure"><p>The Context Window is a free tech and AI brief published every weekday. Items in this edition were checked against the named, linked sources on December 17, 2026, in the morning ET; anything that could not be verified was left out. Corrections: message The Context Window Facebook Page and we will correct the edition in place.</p><p class="amazon-disclosure">As an Amazon Associate I earn from qualifying purchases.</p></footer>
 <script data-goatcounter="https://the-context-window.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body></html>
